@@ -3,7 +3,8 @@
 
 # world[0] : 0 layer
 # world[1] : 1 layer
-world=[[],[]]
+# world[2] : 2 layer
+world=[[],[],[]]
 
 def add_object(o,depth=0):
     global world
